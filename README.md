@@ -2,23 +2,21 @@
 
 Shypyrgy is a native macOS app that helps you find background helpers and support folders left behind after an app is removed. The dark forest and turquoise interface uses native vector tunduk and ram-horn motifs, a minimal mountain-and-yurt illustration, and warm gold details inspired by Kyrgyz felt ornament.
 
-## App preview
+## Screenshot
 
-![Shypyrgy dashboard preview](docs/images/dashboard-preview.png)
+This is a screenshot of Shypyrgy running on macOS.
 
-## Downloads
+![Shypyrgy running on macOS, showing Advanced findings](docs/images/app-overview.png)
 
-Latest release: [Shypyrgy 1.5.0](https://github.com/ambro00/Shypyrgy/releases/tag/v1.5.0). Download the [DMG](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy.dmg) or [ZIP app](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy.zip).
+## Source code
+
+This is the source-only edition of Shypyrgy. It does not publish a prebuilt app or installer. Browse the source here on GitHub, or download the [source snapshot](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy-Source.zip).
 
 ## Use it
 
 Open **Shypyrgy.app**, choose **Overview**, then select **Scan for leftovers**. **App Leftovers** groups likely candidates by app. User-owned files and supported `/Library/LaunchAgents` or `/Library/LaunchDaemons` entries have a **Delete** action. Each deletion requires confirmation; system services also request macOS administrator authorization and are stopped before their plist is removed. macOS records without a deletable file and other protected system items remain review-only. Deletion is permanent. The **Cleanup History** page records removed paths; items quarantined by older versions remain restorable there.
 
 To change the interface language, open **Advanced → Settings → Language** and choose **English** or **Кыргызча**.
-
-## Install
-
-Download `Shypyrgy.zip`, expand it, then move `Shypyrgy.app` to Applications. The app is universal (`arm64` and `x86_64`) and targets macOS 13 or later. This build is ad-hoc signed and is not notarized. Gatekeeper may require approval to open it; see **Signing and notarization** below.
 
 ## Current capabilities
 
@@ -46,11 +44,9 @@ xcodebuild -project Shypyrgy/Shypyrgy.xcodeproj -scheme Shypyrgy -configuration 
 
 The project is generated from `Shypyrgy/project.yml` with XcodeGen. It sets the deployment target to macOS 13.0 and builds both architectures.
 
-## Signing and notarization
+## License
 
-- **Ad-hoc signing** (used for this package) applies a local signature but does not identify a developer and typically does not pass Gatekeeper as a downloaded app.
-- **Developer ID signing** requires an Apple Developer Program Developer ID Application certificate. The developer signs with hardened runtime and a secure timestamp, then verifies the signature.
-- **Notarization** submits the Developer ID signed app to Apple, waits for acceptance, staples the ticket, and verifies it. This build has not been notarized.
+Shypyrgy is open source under the [MIT License](LICENSE).
 
 ## Local data
 
