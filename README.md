@@ -6,7 +6,7 @@ Shypyrgy is a native macOS app that helps you find background helpers and suppor
 
 This is a screenshot of Shypyrgy running on macOS.
 
-![Shypyrgy running on macOS, showing Advanced findings](docs/images/app-overview.png)
+![Shypyrgy running on macOS, showing Advanced findings](docs/images/advanced-findings.png)
 
 ## Source code
 
