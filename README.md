@@ -2,6 +2,10 @@
 
 Shypyrgy is a native macOS app that helps you find background helpers and support folders left behind after an app is removed. The dark forest and turquoise interface uses native vector tunduk and ram-horn motifs, a minimal mountain-and-yurt illustration, and warm gold details inspired by Kyrgyz felt ornament.
 
+## App preview
+
+![Shypyrgy dashboard preview](docs/images/dashboard-preview.png)
+
 ## Downloads
 
 Latest release: [Shypyrgy 1.5.0](https://github.com/ambro00/Shypyrgy/releases/tag/v1.5.0). Download the [DMG](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy.dmg) or [ZIP app](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy.zip).
