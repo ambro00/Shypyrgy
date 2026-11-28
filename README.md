@@ -6,11 +6,11 @@ Shypyrgy is a native macOS app that helps you find background helpers and suppor
 
 This is a screenshot of Shypyrgy running on macOS.
 
-![Shypyrgy running on macOS, showing Advanced findings](docs/images/advanced-findings.png)
+![Shypyrgy overview running on macOS](docs/images/shypyrgy-overview.png)
 
-## Source code
+## Download
 
-This is the source-only edition of Shypyrgy. It does not publish a prebuilt app or installer. Browse the source here on GitHub, or download the [source snapshot](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy-Source.zip).
+Download the [Shypyrgy DMG](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy.dmg) from the latest release and move Shypyrgy to Applications. The release also includes a [source snapshot](https://github.com/ambro00/Shypyrgy/releases/download/v1.5.0/Shypyrgy-Source.zip). Browse the source here on GitHub.
 
 ## Use it
 
