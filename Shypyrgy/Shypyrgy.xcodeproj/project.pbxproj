@@ -1,0 +1,359 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		36C82A11B98F719F43D1C995 /* ShypyrgyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C579B94E6BBE20F220A2C7 /* ShypyrgyApp.swift */; };
+		36D217601033B493611EE642 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2F84ABBABD915C1765F9ABD2 /* Localizable.strings */; };
+		541814EB3DFE5D910EF2E2B1 /* ShypyrgyIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = F3F608E2B4EC168FFF6DCEAD /* ShypyrgyIcon.icns */; };
+		981DAE0927222F02685011C3 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91D0F3AA78C2A7FD20BEB66 /* Models.swift */; };
+		9FD37F448D19DBCE0F1898F9 /* AuditEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F715D04D876D68A6DFE3E9 /* AuditEngine.swift */; };
+		E7812A3068C9DB017614ECAA /* ShypyrgyLogo.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E19FAF3A792CEFB20400007 /* ShypyrgyLogo.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06648F26D44418BF978EC5A4 /* Shypyrgy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shypyrgy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F84ABBABD915C1765F9ABD2 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		42F715D04D876D68A6DFE3E9 /* AuditEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuditEngine.swift; sourceTree = "<group>"; };
+		6E19FAF3A792CEFB20400007 /* ShypyrgyLogo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ShypyrgyLogo.png; sourceTree = "<group>"; };
+		A4C579B94E6BBE20F220A2C7 /* ShypyrgyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShypyrgyApp.swift; sourceTree = "<group>"; };
+		F3F608E2B4EC168FFF6DCEAD /* ShypyrgyIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = ShypyrgyIcon.icns; sourceTree = "<group>"; };
+		F91D0F3AA78C2A7FD20BEB66 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4B1043830F2ADBF0B5E9DFFD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F3F608E2B4EC168FFF6DCEAD /* ShypyrgyIcon.icns */,
+				6E19FAF3A792CEFB20400007 /* ShypyrgyLogo.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4E34BA358286C665848C9FB8 /* ky.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				2F84ABBABD915C1765F9ABD2 /* Localizable.strings */,
+			);
+			name = ky.lproj;
+			path = Resources/ky.lproj;
+			sourceTree = "<group>";
+		};
+		69D8A6C88785C84FA23A3D0F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				06648F26D44418BF978EC5A4 /* Shypyrgy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD9FB7C395857710A3BD5D67 = {
+			isa = PBXGroup;
+			children = (
+				4E34BA358286C665848C9FB8 /* ky.lproj */,
+				4B1043830F2ADBF0B5E9DFFD /* Resources */,
+				F1707F058C67C6BE4C646173 /* Sources */,
+				69D8A6C88785C84FA23A3D0F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F1707F058C67C6BE4C646173 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				42F715D04D876D68A6DFE3E9 /* AuditEngine.swift */,
+				F91D0F3AA78C2A7FD20BEB66 /* Models.swift */,
+				A4C579B94E6BBE20F220A2C7 /* ShypyrgyApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		902B9A58690617F44D5CA67E /* Shypyrgy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22A3DC608C2360778E7972B8 /* Build configuration list for PBXNativeTarget "Shypyrgy" */;
+			buildPhases = (
+				3AB3B5403007582323D429B8 /* Sources */,
+				0A9B7785BEA63BEEFB396462 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Shypyrgy;
+			packageProductDependencies = (
+			);
+			productName = Shypyrgy;
+			productReference = 06648F26D44418BF978EC5A4 /* Shypyrgy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B6BD48296F296C86E7ADFD63 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					902B9A58690617F44D5CA67E = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 5A3CD4B97148B686ACE8F263 /* Build configuration list for PBXProject "Shypyrgy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DD9FB7C395857710A3BD5D67;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 69D8A6C88785C84FA23A3D0F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				902B9A58690617F44D5CA67E /* Shypyrgy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A9B7785BEA63BEEFB396462 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36D217601033B493611EE642 /* Localizable.strings in Resources */,
+				541814EB3DFE5D910EF2E2B1 /* ShypyrgyIcon.icns in Resources */,
+				E7812A3068C9DB017614ECAA /* ShypyrgyLogo.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3AB3B5403007582323D429B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FD37F448D19DBCE0F1898F9 /* AuditEngine.swift in Sources */,
+				981DAE0927222F02685011C3 /* Models.swift in Sources */,
+				36C82A11B98F719F43D1C995 /* ShypyrgyApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CA49B28A867EE3C0151F8A03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "arm64 x86_64";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Shypyrgy;
+				INFOPLIST_KEY_CFBundleName = Shypyrgy;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.5.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shypyrgy.app;
+				PRODUCT_NAME = Shypyrgy;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D70040718B0C53480D3BD677 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/GeneratedInfo.plist;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Shypyrgy does not automate other apps.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Shypyrgy";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		ED14B65C31F909EB91F97407 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "arm64 x86_64";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Shypyrgy;
+				INFOPLIST_KEY_CFBundleName = Shypyrgy;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.5.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shypyrgy.app;
+				PRODUCT_NAME = Shypyrgy;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F120DB3C7EE33FA2B5446000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/GeneratedInfo.plist;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Shypyrgy does not automate other apps.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Shypyrgy";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22A3DC608C2360778E7972B8 /* Build configuration list for PBXNativeTarget "Shypyrgy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F120DB3C7EE33FA2B5446000 /* Debug */,
+				D70040718B0C53480D3BD677 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5A3CD4B97148B686ACE8F263 /* Build configuration list for PBXProject "Shypyrgy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA49B28A867EE3C0151F8A03 /* Debug */,
+				ED14B65C31F909EB91F97407 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B6BD48296F296C86E7ADFD63 /* Project object */;
+}
